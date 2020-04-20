@@ -55,8 +55,10 @@ Section "Device"
 EndSection
 ```
 
-The `Device0` part is arbitrary. It can be anything you want. 
+The `Device0` part is arbitrary. It can be anything you want.
+
 You also need to do with with sudo or as root.
+
 Once you save those changes, reboot, then try running `xbacklight` again. It should work!
 
 ```
@@ -68,3 +70,6 @@ $ xbacklight
 $ xbacklight -dec 10
 $ 34.339623
 ```
+Also test out the Fn keys on your keyboard for screen brightness, they should work as well!
+
+You might get suggestions searching online to use `xrandr` instead of `xbacklight` to get this to work. `xrandr` will work, however, it is changing software-based screen brightness rather than changing the hardware brightness.
