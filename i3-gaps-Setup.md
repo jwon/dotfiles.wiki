@@ -10,7 +10,7 @@ The X1 Carbon has a HiDPI screen and that doesn't bode well with i3's initial se
 
 Quick and easy fix can be found here: https://dougie.io/linux/hidpi-retina-i3wm/
 
-Basically, there's two thing you need to do.
+Basically, there's two things you need to do.
 First, create/edit `~/.Xresources` and add the following:
 ```
 Xft.dpi: 192
@@ -29,3 +29,42 @@ export GDK_DPI_SCALE=0.5
 export QT_AUTO_SCREEN_SCALE_FACTOR=1
 ```
 Reboot and things should look much better.
+
+# Screen backlight Fn keys
+Even if you use my i3 config that has the mappings for the keyboard Fn keys to adjust the screen backlight, it won't work out of the box. There are two things that need to be done.
+
+Firstly, make sure you have `xbacklight` installed:
+```
+sudo apt install xbacklight
+```
+
+Secondly, see if `xbacklight` works (it doesn't out of the box on my Pop! OS 19.10 installation):
+```
+$ xbacklight
+No outputs have backlight properties
+```
+
+If you get the output above, you need to tweak your Xorg config to get `xbacklight` to work correctly.
+
+To fix, open up `/etc/X11/xorg.conf` (create one if it doesn't exist), and add the following:
+```
+Section "Device"
+    Identifier  "Device0"
+    Driver      "intel"
+    Option      "Backlight"  "intel_backlight"
+EndSection
+```
+
+The `Device0` part is arbitrary. It can be anything you want. 
+You also need to do with with sudo or as root.
+Once you save those changes, reboot, then try running `xbacklight` again. It should work!
+
+```
+$ xbacklight
+39.339623
+$ xbacklight -inc 5
+$ xbacklight       
+44.339623
+$ xbacklight -dec 10
+$ 34.339623
+```
