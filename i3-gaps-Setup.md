@@ -77,7 +77,7 @@ You might get suggestions searching online to use `xrandr` instead of `xbackligh
 # External monitor / dock setup
 I want i3 to automatically detect when a display is plugged in and load the appropriate xrandr config including display layout, etc. 
 
-I believe the best way to do this is to use autorandr.
+I believe the best way to do this is to use `autorandr`.
 Instructions here: https://github.com/phillipberndt/autorandr/
 
 In essence though, you want to:
@@ -98,6 +98,8 @@ autorandr --save docked
 
 At this point, autorandr should take care of changing the display layout any time you hot plug the display device.
 You can check which layout is currently applied by running `autorandr`. Example:
+```
 $ autorandr
 laptop
 docked (detected) (current)
+```
