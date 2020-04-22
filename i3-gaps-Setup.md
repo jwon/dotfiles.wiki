@@ -73,3 +73,31 @@ $ 34.339623
 Also test out the Fn keys on your keyboard for screen brightness, they should work as well!
 
 You might get suggestions searching online to use `xrandr` instead of `xbacklight` to get this to work. `xrandr` will work, however, it is changing software-based screen brightness rather than changing the hardware brightness.
+
+# External monitor / dock setup
+I want i3 to automatically detect when a display is plugged in and load the appropriate xrandr config including display layout, etc. 
+
+I believe the best way to do this is to use autorandr.
+Instructions here: https://github.com/phillipberndt/autorandr/
+
+In essence though, you want to:
+```
+sudo apt install autorandr
+``` 
+Setup your display layout with nothing plugged in (just using your laptop screen) and run:
+```
+autorandr --save laptop
+```
+
+Then plug in your dock and/or external monitor and get your display layout just the way you want it. I like using `arandr` for this. 
+
+Once everything is setup the way you want it, run:
+```
+autorandr --save docked
+```
+
+At this point, autorandr should take care of changing the display layout any time you hot plug the display device.
+You can check which layout is currently applied by running `autorandr`. Example:
+$ autorandr
+laptop
+docked (detected) (current)
