@@ -41,7 +41,7 @@ sudo apt install xbacklight
 Secondly, see if `xbacklight` works (it doesn't out of the box on my Pop! OS 19.10 installation):
 ```
 $ xbacklight
-No outputs have backlight properties
+No outputs have backlight property
 ```
 
 If you get the output above, you need to tweak your Xorg config to get `xbacklight` to work correctly.
