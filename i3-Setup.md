@@ -1,7 +1,7 @@
 # Intro
-I currently have a [Lenovo Thinkpad X1 Carbon Gen 6](https://wiki.archlinux.org/index.php/Lenovo_ThinkPad_X1_Carbon_(Gen_6)) and I wanted to document my process of getting i3-gaps working and setup on a fresh install of an Ubuntu-based distro.
+I currently have a [Lenovo Thinkpad X1 Carbon Gen 6](https://wiki.archlinux.org/index.php/Lenovo_ThinkPad_X1_Carbon_(Gen_6)) and I wanted to document my process of getting i3 working and setup on a fresh install of an Ubuntu-based distro.
 
-I am currently using [Pop! OS](https://system76.com/pop) by System 76, but these instructions should work on any Ubuntu-based distro.
+I am currently using i3 on Ubuntu 20.04, but these instructions should work on any Ubuntu-based distro.
 
 I am assuming you are using the i3 config in my dotfiles repo here: https://github.com/jwon/dotfiles/blob/master/i3/.config/i3/config
 
