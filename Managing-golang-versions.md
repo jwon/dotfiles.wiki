@@ -55,3 +55,9 @@ go - status is manual.
  slave gofmt: /home/jwon/sdk/go1.13.10/bin/gofmt
 Current `best' version is /usr/lib/golang/bin/go.
 ```
+
+At this point, `go` now points to our 1.13.10 installation!
+```
+$ go version
+go version go1.13.10 linux/amd64
+```
