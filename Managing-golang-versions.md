@@ -9,7 +9,7 @@ I want to use go 1.13.10. I can achieve like so:
 $ go get golang.org/dl/go1.13.10
 $ go1.13.10 download
 ```
-At this point, go 1.13.10 should be installed in `~/sdk/go1.13.10`
+At this point, go 1.13.10 should be installed in `~/go/bin/go1.13.10`
 
 # Use `update-alternatives` to switch where the `go` binary points to
 ```
